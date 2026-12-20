@@ -1,28 +1,28 @@
 /* =========================================================
    FIBLY — Modern, Cute, Student-Friendly SaaS Stylesheet
-   Pure CSS3 (No frameworks) · White + Soft Purple/Blue Theme
+   Pure CSS3 (No frameworks) · White + Soft Orange Theme
    ========================================================= */
 
 :root {
   --bg-page: #ffffff;
-  --bg-soft: #f6f7ff;
+  --bg-soft: #fff8f3;
   --bg-card: #ffffff;
-  --bg-code: #14182b;
+  --bg-code: #1c1917;
 
-  --text-main: #181a2a;
-  --text-muted: #5a607f;
-  --text-light: #7c82a1;
+  --text-main: #1f1712;
+  --text-muted: #6b5b52;
+  --text-light: #948176;
 
-  --primary: #6366f1;
-  --primary-dark: #4f46e5;
-  --secondary: #7c3aed;
-  --accent-blue: #3b82f6;
-  --primary-soft: #eef0ff;
-  --purple-soft: #f3ecff;
-  --blue-soft: #eaf3ff;
+  --primary: #f97316;
+  --primary-dark: #c2410c;
+  --secondary: #ea580c;
+  --accent-blue: #f59e0b;
+  --primary-soft: #fff1e6;
+  --purple-soft: #ffedd5;
+  --blue-soft: #fef3c7;
 
-  --border: #e5e7fb;
-  --border-strong: #cdd2f7;
+  --border: #fde4d2;
+  --border-strong: #fbc9a7;
 
   --success-bg: #ecfdf5;
   --success-text: #065f46;
@@ -41,9 +41,9 @@
   --radius-lg: 22px;
   --radius-pill: 999px;
 
-  --shadow-sm: 0 4px 14px rgba(79, 70, 229, 0.06);
-  --shadow-md: 0 12px 30px rgba(79, 70, 229, 0.09);
-  --shadow-hover: 0 18px 36px rgba(99, 102, 241, 0.14);
+  --shadow-sm: 0 4px 14px rgba(234, 88, 12, 0.06);
+  --shadow-md: 0 12px 30px rgba(234, 88, 12, 0.09);
+  --shadow-hover: 0 18px 36px rgba(249, 115, 22, 0.16);
 
   --transition: 0.25s cubic-bezier(0.22, 1, 0.36, 1);
   --font-sans: "Plus Jakarta Sans", "Noto Sans Tamil", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -127,7 +127,7 @@ select {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 6px 16px rgba(99, 102, 241, 0.28);
+  box-shadow: 0 6px 16px rgba(249, 115, 22, 0.28);
 }
 
 .brand-text {
@@ -244,7 +244,7 @@ select {
 .lang-btn.active {
   background: linear-gradient(135deg, var(--primary), var(--secondary));
   color: #fff;
-  box-shadow: 0 3px 10px rgba(99, 102, 241, 0.25);
+  box-shadow: 0 3px 10px rgba(249, 115, 22, 0.25);
 }
 
 .mobile-menu-btn {
@@ -311,12 +311,12 @@ select {
 .btn-primary {
   background: linear-gradient(135deg, var(--primary), var(--secondary));
   color: #fff;
-  box-shadow: 0 8px 20px rgba(99, 102, 241, 0.28);
+  box-shadow: 0 8px 20px rgba(249, 115, 22, 0.28);
 }
 
 .btn-primary:hover:not(:disabled) {
   transform: translateY(-2px);
-  box-shadow: 0 12px 26px rgba(99, 102, 241, 0.36);
+  box-shadow: 0 12px 26px rgba(234, 88, 12, 0.36);
 }
 
 .btn-secondary {
@@ -326,7 +326,7 @@ select {
 }
 
 .btn-secondary:hover:not(:disabled) {
-  background: #e1e5ff;
+  background: #ffe3cc;
   transform: translateY(-2px);
 }
 
@@ -371,7 +371,7 @@ select {
   position: relative;
   padding: 64px 0 72px;
   overflow: hidden;
-  background: radial-gradient(circle at top center, #f4f5ff 0%, #ffffff 65%);
+  background: radial-gradient(circle at top center, #fff2e6 0%, #ffffff 65%);
 }
 
 .hero-glow {
@@ -385,7 +385,7 @@ select {
 .hero-glow-1 {
   width: 340px;
   height: 340px;
-  background: #c7d2fe;
+  background: #fed7aa;
   top: -100px;
   left: -80px;
 }
@@ -393,7 +393,7 @@ select {
 .hero-glow-2 {
   width: 320px;
   height: 320px;
-  background: #ddd6fe;
+  background: #fde68a;
   top: 40px;
   right: -80px;
 }
@@ -429,7 +429,7 @@ select {
   font-weight: 800;
   letter-spacing: -0.04em;
   line-height: 1.05;
-  background: linear-gradient(135deg, #312e81 0%, var(--primary) 50%, var(--secondary) 100%);
+  background: linear-gradient(135deg, #7c2d12 0%, var(--primary) 52%, var(--accent-blue) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   margin-bottom: 10px;
@@ -740,7 +740,7 @@ select {
 }
 
 .learn-example-box {
-  background: linear-gradient(135deg, #f5f7ff, #f6f0ff);
+  background: linear-gradient(135deg, #fff7ed, #fef3c7);
   border: 1px solid var(--border);
   border-left: 4px solid var(--primary);
   border-radius: var(--radius-sm);
@@ -787,7 +787,7 @@ select {
   width: 100%;
   height: 10px;
   border-radius: var(--radius-pill);
-  background: #e4e7fa;
+  background: #fde8d7;
   overflow: hidden;
   margin-bottom: 18px;
 }
@@ -830,7 +830,7 @@ select {
   background: linear-gradient(135deg, var(--primary), var(--secondary));
   color: #fff;
   border-color: transparent;
-  box-shadow: 0 5px 14px rgba(99, 102, 241, 0.25);
+  box-shadow: 0 5px 14px rgba(249, 115, 22, 0.25);
 }
 
 .step-pill-btn.completed:not(.active) {
@@ -922,12 +922,12 @@ select {
 }
 
 .guide-tip-box {
-  background: var(--blue-soft);
-  border: 1px solid #bfdbfe;
+  background: var(--primary-soft);
+  border: 1px solid #fed7aa;
   border-radius: var(--radius-sm);
   padding: 14px 16px;
   font-size: 0.92rem;
-  color: #1e3a8a;
+  color: #9a3412;
   margin-top: 18px;
 }
 
@@ -937,7 +937,7 @@ select {
   border-radius: var(--radius-md);
   overflow: hidden;
   margin-top: 18px;
-  border: 1px solid #262c49;
+  border: 1px solid #3b2f2a;
 }
 
 .code-block-header {
@@ -945,16 +945,16 @@ select {
   align-items: center;
   justify-content: space-between;
   padding: 10px 16px;
-  background: #1d223b;
-  color: #cbd5e1;
+  background: #29221e;
+  color: #e7e5e4;
   font-size: 0.82rem;
   font-family: var(--font-mono);
 }
 
 .copy-code-btn {
-  background: rgba(99, 102, 241, 0.22);
-  color: #e0e7ff;
-  border: 1px solid rgba(129, 140, 248, 0.4);
+  background: rgba(249, 115, 22, 0.22);
+  color: #ffedd5;
+  border: 1px solid rgba(251, 146, 60, 0.45);
   border-radius: 8px;
   padding: 5px 12px;
   font-size: 0.78rem;
@@ -987,7 +987,7 @@ select {
   font-size: 0.89rem;
   padding: 10px 14px;
   border-radius: var(--radius-sm);
-  background: #f9faff;
+  background: #fffaf5;
   border: 1px solid var(--border);
 }
 
@@ -1005,7 +1005,7 @@ select {
   margin-top: 22px;
   padding: 20px;
   border-radius: var(--radius-md);
-  background: linear-gradient(135deg, #f5f7ff, #f3ecff);
+  background: linear-gradient(135deg, #fff7ed, #ffedd5);
   border: 1px solid var(--border-strong);
 }
 
@@ -1210,7 +1210,7 @@ select {
 .form-group select:focus {
   outline: none;
   border-color: var(--primary);
-  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.16);
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.18);
 }
 
 .form-group input.invalid,
@@ -1319,7 +1319,7 @@ select {
 }
 
 .students-table tbody tr:hover:not(.empty-row) {
-  background: #fafaff;
+  background: #fffaf5;
 }
 
 .empty-row td {

@@ -12,7 +12,7 @@ FIBLY is a beginner-friendly educational website built specifically for college 
 fibly/
 │
 ├── index.html   # Page layout, sections, and student demo UI
-├── style.css    # Clean white + soft purple/blue responsive styling
+├── style.css    # Clean white + soft orange responsive styling
 ├── script.js    # Firebase config, Firestore CRUD, Auth bonus, and English/Tamil i18n
 └── README.md    # Beginner setup & deployment guide
 ```

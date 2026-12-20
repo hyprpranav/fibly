@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FIBLY — Learn. Connect. Build.</title>
+  <meta name="description" content="FIBLY is a beginner-friendly educational platform that teaches college students how to connect HTML, CSS, and JavaScript websites with Firebase." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Navigation Bar -->
+  <header class="navbar" id="top">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="FIBLY Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2L4 6.5V17.5L12 22L20 17.5V6.5L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M12 22V12M12 12L20 6.5M12 12L4 6.5" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">FIBLY</span>
+          <span class="brand-badge" data-i18n="navBadge">EDU</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navMenu" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active" data-i18n="navHome">Home</a>
+        <a href="#learn" class="nav-link" data-i18n="navLearn">Learn</a>
+        <a href="#guide" class="nav-link" data-i18n="navGuide">Step Guide</a>
+        <a href="#demo" class="nav-link" data-i18n="navDemo">Student Demo</a>
+        <a href="#auth-module" class="nav-link" data-i18n="navAuth">Auth Bonus</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Firebase Live Status Pill -->
+        <button type="button" class="status-pill" id="navStatusPill" title="Check Firebase Connection Status">
+          <span class="status-dot" id="navStatusDot"></span>
+          <span class="status-text" id="navStatusText" data-i18n="statusChecking">Checking...</span>
+        </button>
+
+        <!-- Language Switcher (English / தமிழ்) -->
+        <div class="lang-switcher" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" data-lang="en" id="langEnBtn">English</button>
+          <button type="button" class="lang-btn" data-lang="ta" id="langTaBtn">தமிழ்</button>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- A. HOME / HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-pill">
+            <span class="pill-sparkle" aria-hidden="true">✦</span>
+            <span data-i18n="heroPill">Built for College Students &amp; Beginners</span>
+          </div>
+
+          <h1 class="hero-title">FIBLY</h1>
+          <p class="hero-tagline" data-i18n="heroTagline">Learn. Connect. Build.</p>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">"Your first step into Firebase development."</p>
+          <p class="hero-description" data-i18n="heroDesc">
+            Master Firebase step by step using plain HTML, CSS, and JavaScript. No complex frameworks—just clear concepts, guided setup, and a real Cloud Firestore student demo.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#learn" class="btn btn-primary btn-lg" id="getStartedBtn" data-i18n="getStartedBtn">
+              Get Started
+            </a>
+            <a href="#guide" class="btn btn-secondary btn-lg" data-i18n="openGuideBtn">
+              8-Step Setup Guide
+            </a>
+            <a href="#demo" class="btn btn-ghost btn-lg" data-i18n="tryDemoBtn">
+              Try Student Demo
+            </a>
+          </div>
+        </div>
+
+        <!-- Three Main Home Cards -->
+        <div class="home-cards-grid">
+          <a href="#learn" class="home-feature-card">
+            <div class="card-icon-box icon-purple" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <span class="card-step-tag" data-i18n="homeCard1Tag">01 · Fundamentals</span>
+            <h2 class="card-title" data-i18n="homeCard1Title">Learn Firebase</h2>
+            <p class="card-desc" data-i18n="homeCard1Desc">
+              Understand Firestore, Authentication, Hosting, and Firebase Console in simple English or Tamil with real student examples.
+            </p>
+            <span class="card-link-arrow" data-i18n="homeCard1Cta">Explore 7 Topics →</span>
+          </a>
+
+          <a href="#guide" class="home-feature-card">
+            <div class="card-icon-box icon-blue" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <span class="card-step-tag" data-i18n="homeCard2Tag">02 · Integration</span>
+            <h2 class="card-title" data-i18n="homeCard2Title">Connect Your Website</h2>
+            <p class="card-desc" data-i18n="homeCard2Desc">
+              Follow 8 interactive steps—from creating a Firebase project and pasting your config to deploying on GitHub Pages.
+            </p>
+            <span class="card-link-arrow" data-i18n="homeCard2Cta">Start Step-by-Step →</span>
+          </a>
+
+          <a href="#step7-anchor" class="home-feature-card" id="homeTestCard">
+            <div class="card-icon-box icon-indigo" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <polyline points="22 4 12 14.01 9 11.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <span class="card-step-tag" data-i18n="homeCard3Tag">03 · Live Sandbox</span>
+            <h2 class="card-title" data-i18n="homeCard3Title">Test Your Firebase Connection</h2>
+            <p class="card-desc" data-i18n="homeCard3Desc">
+              Verify your Firebase SDK setup in one click and test saving, viewing, and deleting student records in Cloud Firestore.
+            </p>
+            <span class="card-link-arrow" data-i18n="homeCard3Cta">Run Connection Test →</span>
+          </a>
+        </div>
+
+        <!-- Student-Friendly Dashboard Summary Strip -->
+        <div class="dashboard-strip" aria-label="Student Progress Dashboard">
+          <div class="dash-item">
+            <span class="dash-label" data-i18n="dashProgressLabel">Tutorial Progress</span>
+            <strong class="dash-value" id="dashProgressValue">Step 1 / 8</strong>
+          </div>
+          <div class="dash-divider" aria-hidden="true"></div>
+          <div class="dash-item">
+            <span class="dash-label" data-i18n="dashCompletedLabel">Steps Completed</span>
+            <strong class="dash-value" id="dashCompletedValue">0 / 8</strong>
+          </div>
+          <div class="dash-divider" aria-hidden="true"></div>
+          <div class="dash-item">
+            <span class="dash-label" data-i18n="dashFirebaseLabel">Firebase Status</span>
+            <strong class="dash-value" id="dashFirebaseValue" data-i18n="statusNotConfigured">Not Configured</strong>
+          </div>
+          <div class="dash-divider" aria-hidden="true"></div>
+          <div class="dash-item">
+            <span class="dash-label" data-i18n="dashStudentsLabel">Loaded Students</span>
+            <strong class="dash-value" id="dashStudentsValue">0</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- B. FIREBASE LEARNING SECTION -->
+    <section id="learn" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow" data-i18n="learnEyebrow">BEGINNER CONCEPTS</span>
+            <h2 class="section-title" data-i18n="learnTitle">Firebase Learning Hub</h2>
+            <p class="section-subtitle" data-i18n="learnSubtitle">
+              Click any card below to expand simple explanations and real-world student examples.
+            </p>
+          </div>
+          <div class="section-controls">
+            <button type="button" class="btn btn-outline btn-sm" id="expandAllBtn" data-i18n="expandAllBtn">Expand All</button>
+            <button type="button" class="btn btn-outline btn-sm" id="collapseAllBtn" data-i18n="collapseAllBtn">Collapse All</button>
+          </div>
+        </div>
+
+        <!-- 7 Expandable Learning Cards rendered cleanly by script.js -->
+        <div class="learn-grid" id="learnCardsContainer"></div>
+      </div>
+    </section>
+
+    <!-- C. STEP-BY-STEP FIREBASE CONNECTION GUIDE -->
+    <section id="guide" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow" data-i18n="guideEyebrow">INTERACTIVE TUTORIAL</span>
+            <h2 class="section-title" data-i18n="guideTitle">Step-by-Step Firebase Connection Guide</h2>
+            <p class="section-subtitle" data-i18n="guideSubtitle">
+              Follow these 8 steps in order to connect your HTML, CSS, and JavaScript website to Firebase and deploy it on GitHub Pages.
+            </p>
+          </div>
+        </div>
+
+        <!-- Progress Indicator -->
+        <div class="tutorial-progress-card">
+          <div class="progress-top-row">
+            <span class="progress-label" id="progressStepText">Step 1 of 8</span>
+            <span class="progress-percent" id="progressPercentText">13%</span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="13" id="tutorialProgressBar">
+            <div class="progress-fill" id="tutorialProgressFill" style="width: 12.5%;"></div>
+          </div>
+
+          <!-- Clickable Step Pills -->
+          <div class="step-pills" id="stepPillsContainer" role="tablist" aria-label="Tutorial Steps"></div>
+        </div>
+
+        <!-- Active Step Display Card -->
+        <div class="guide-viewer-card" id="step7-anchor">
+          <div class="guide-step-header">
+            <div class="guide-step-badge" id="activeStepBadge">STEP 1</div>
+            <button type="button" class="btn btn-outline btn-sm complete-toggle-btn" id="markStepCompleteBtn">
+              Mark Step Complete
+            </button>
+          </div>
+
+          <h3 class="guide-step-title" id="activeStepTitle"></h3>
+          <p class="guide-step-summary" id="activeStepSummary"></p>
+
+          <div class="guide-step-body" id="activeStepBody"></div>
+
+          <!-- Step 7 Special Interactive Connection Tester (visible when Step 7 is active) -->
+          <div class="connection-tester-box" id="connectionTesterBox" hidden>
+            <div class="tester-header">
+              <div>
+                <h4 data-i18n="testerHeading">Live Firebase Connection Check</h4>
+                <p data-i18n="testerSubtext">Click the button below to verify your Firebase configuration and Cloud Firestore connection.</p>
+              </div>
+              <button type="button" class="btn btn-primary" id="testConnectionBtn" data-i18n="testConnectionBtn">
+                Test Firebase Connection
+              </button>
+            </div>
+            <div class="tester-result" id="testConnectionResult" aria-live="polite"></div>
+          </div>
+
+          <!-- Step-by-Step Navigation -->
+          <div class="guide-nav-footer">
+            <button type="button" class="btn btn-outline" id="prevStepBtn" data-i18n="prevStepBtn">← Previous Step</button>
+            <span class="guide-nav-hint" id="guideNavHint"></span>
+            <button type="button" class="btn btn-primary" id="nextStepBtn" data-i18n="nextStepBtn">Next Step →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. PRACTICAL DEMO: STUDENT REGISTRATION -->
+    <section id="demo" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow" data-i18n="demoEyebrow">HANDS-ON PRACTICE</span>
+            <h2 class="section-title" data-i18n="demoTitle">Student Registration Demo</h2>
+            <p class="section-subtitle" data-i18n="demoSubtitle">
+              Practice saving, viewing, and deleting student records using Firebase Cloud Firestore.
+            </p>
+          </div>
+          <div class="demo-mode-badge" id="demoModeBadge">
+            <span class="mode-dot"></span>
+            <span id="demoModeText" data-i18n="demoModeChecking">Checking Firebase mode...</span>
+          </div>
+        </div>
+
+        <!-- Sandbox Fallback Notice when Firebase config is still placeholder -->
+        <div class="info-banner" id="placeholderModeBanner" hidden>
+          <div class="info-banner-text">
+            <strong data-i18n="placeholderBannerTitle">Firebase config not added yet!</strong>
+            <span data-i18n="placeholderBannerBody">
+              Paste your Firebase project keys in script.js to store records in live Cloud Firestore. Want to test the UI right now before setting up Firebase?
+            </span>
+          </div>
+          <label class="toggle-switch-label">
+            <input type="checkbox" id="localPreviewToggle" />
+            <span class="toggle-slider"></span>
+            <span class="toggle-text" data-i18n="localPreviewToggleLabel">Enable Local UI Preview</span>
+          </label>
+        </div>
+
+        <div class="demo-layout">
+          <!-- Registration Form Card -->
+          <div class="demo-card">
+            <h3 class="demo-card-title" data-i18n="formCardTitle">Register a New Student</h3>
+            <p class="demo-card-desc" data-i18n="formCardDesc">
+              Fill out all four fields below and click Register Student to save to Cloud Firestore.
+            </p>
+
+            <form id="studentForm" novalidate>
+              <div class="form-group">
+                <label for="studentName" data-i18n="labelStudentName">Student Name</label>
+                <input
+                  type="text"
+                  id="studentName"
+                  name="studentName"
+                  placeholder="e.g., Ananya Sharma"
+                  data-i18n-placeholder="placeholderStudentName"
+                  required
+                />
+                <span class="field-error" id="errorStudentName"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="registerNumber" data-i18n="labelRegisterNumber">Register Number</label>
+                <input
+                  type="text"
+                  id="registerNumber"
+                  name="registerNumber"
+                  placeholder="e.g., 22CS101"
+                  data-i18n-placeholder="placeholderRegisterNumber"
+                  required
+                />
+                <span class="field-error" id="errorRegisterNumber"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="department" data-i18n="labelDepartment">Department</label>
+                <select id="department" name="department" required>
+                  <option value="" data-i18n="deptPlaceholder">Select Department</option>
+                  <option value="CSE" data-i18n="deptCSE">Computer Science (CSE)</option>
+                  <option value="IT" data-i18n="deptIT">Information Technology (IT)</option>
+                  <option value="ECE" data-i18n="deptECE">Electronics &amp; Communication (ECE)</option>
+                  <option value="EEE" data-i18n="deptEEE">Electrical &amp; Electronics (EEE)</option>
+                  <option value="MECH" data-i18n="deptMECH">Mechanical Engineering (MECH)</option>
+                  <option value="CIVIL" data-i18n="deptCIVIL">Civil Engineering (CIVIL)</option>
+                  <option value="AIDS" data-i18n="deptAIDS">AI &amp; Data Science (AI&amp;DS)</option>
+                </select>
+                <span class="field-error" id="errorDepartment"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="studentEmail" data-i18n="labelEmail">Email</label>
+                <input
+                  type="email"
+                  id="studentEmail"
+                  name="studentEmail"
+                  placeholder="e.g., ananya@college.edu"
+                  data-i18n-placeholder="placeholderEmail"
+                  required
+                />
+                <span class="field-error" id="errorEmail"></span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-full" id="registerStudentBtn" data-i18n="registerStudentBtn">
+                  Register Student
+                </button>
+              </div>
+            </form>
+
+            <div class="feedback-box" id="formFeedback" aria-live="polite"></div>
+          </div>
+
+          <!-- Student Table Card -->
+          <div class="demo-card demo-table-card">
+            <div class="table-card-header">
+              <div>
+                <h3 class="demo-card-title" data-i18n="tableCardTitle">Registered Students</h3>
+                <p class="demo-card-desc" data-i18n="tableCardDesc">
+                  Records stored in the "students" Firestore collection.
+                </p>
+              </div>
+              <div class="table-toolbar">
+                <button type="button" class="btn btn-secondary btn-sm" id="viewStudentsBtn" data-i18n="viewStudentsBtn">
+                  View Students
+                </button>
+              </div>
+            </div>
+
+            <div class="feedback-box" id="tableFeedback" aria-live="polite"></div>
+
+            <div class="table-responsive">
+              <table class="students-table" id="studentsTable">
+                <thead>
+                  <tr>
+                    <th data-i18n="thName">Student Name</th>
+                    <th data-i18n="thRegNo">Register No</th>
+                    <th data-i18n="thDept">Department</th>
+                    <th data-i18n="thEmail">Email</th>
+                    <th data-i18n="thAction">Action</th>
+                  </tr>
+                </thead>
+                <tbody id="studentsTableBody">
+                  <tr class="empty-row">
+                    <td colspan="5" data-i18n="emptyTableText">
+                      Click "View Students" to load records or register a new student.
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. OPTIONAL BONUS MODULE: FIREBASE AUTHENTICATION -->
+    <section id="auth-module" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow" data-i18n="authEyebrow">OPTIONAL LEARNING MODULE</span>
+            <h2 class="section-title" data-i18n="authTitle">Bonus: Firebase Authentication</h2>
+            <p class="section-subtitle" data-i18n="authSubtitle">
+              Authentication is optional for the basic demo above. Use this bonus section to learn how student login protects your Firestore database.
+            </p>
+          </div>
+        </div>
+
+        <div class="auth-grid">
+          <!-- Interactive Auth Tester -->
+          <div class="demo-card">
+            <div class="auth-status-bar" id="authStatusBar">
+              <span class="auth-badge" id="authUserBadge" data-i18n="authSignedOut">Not Signed In</span>
+            </div>
+
+            <form id="authForm" novalidate>
+              <div class="form-group">
+                <label for="authEmail" data-i18n="authEmailLabel">Student Login Email</label>
+                <input type="email" id="authEmail" placeholder="student@college.edu" data-i18n-placeholder="authEmailPlaceholder" />
+              </div>
+              <div class="form-group">
+                <label for="authPassword" data-i18n="authPasswordLabel">Password (min 6 characters)</label>
+                <input type="password" id="authPassword" placeholder="••••••" />
+              </div>
+              <div class="auth-btn-row">
+                <button type="button" class="btn btn-primary btn-sm" id="authSignUpBtn" data-i18n="authSignUpBtn">Create Account</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="authSignInBtn" data-i18n="authSignInBtn">Sign In</button>
+                <button type="button" class="btn btn-outline btn-sm" id="authAnonBtn" data-i18n="authAnonBtn">Guest Sign-In</button>
+                <button type="button" class="btn btn-danger-outline btn-sm" id="authSignOutBtn" data-i18n="authSignOutBtn" hidden>Sign Out</button>
+              </div>
+            </form>
+
+            <div class="feedback-box" id="authFeedback" aria-live="polite"></div>
+          </div>
+
+          <!-- Auth Explanation & Modular Code Snippet -->
+          <div class="demo-card">
+            <h3 class="demo-card-title" data-i18n="authCodeTitle">How Modular Auth Works</h3>
+            <p class="demo-card-desc" data-i18n="authCodeDesc">
+              When Authentication is enabled in Firebase Console, signed-in users get a unique user ID (uid). Your Firestore Security Rules can check "request.auth != null" so strangers cannot write to your database.
+            </p>
+            <div class="code-block-wrapper">
+              <div class="code-block-header">
+                <span>auth-example.js</span>
+                <button type="button" class="copy-code-btn" data-copy-target="authCodeSnippet" data-i18n="copyCodeBtn">Copy Code</button>
+              </div>
+              <pre><code id="authCodeSnippet">import { getAuth, signInWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
+
+const auth = getAuth(app);
+const userCredential = await signInWithEmailAndPassword(auth, email, password);
+console.log("Signed in UID:", userCredential.user.uid);</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Simple Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <strong>FIBLY</strong> — <span data-i18n="heroTagline">Learn. Connect. Build.</span>
+      </div>
+      <p class="footer-note" data-i18n="footerNote">
+        Built with HTML5, CSS3, Vanilla JavaScript &amp; Firebase Modular Web SDK for students.
+      </p>
+      <div class="footer-links">
+        <a href="#home" data-i18n="navHome">Home</a>
+        <a href="#learn" data-i18n="navLearn">Learn</a>
+        <a href="#guide" data-i18n="navGuide">Step Guide</a>
+        <a href="#demo" data-i18n="navDemo">Student Demo</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
